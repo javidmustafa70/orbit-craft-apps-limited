@@ -1,0 +1,6 @@
+{
+  "name": "Orbit Craft Studio — Orbit Craft Apps Limited",
+  "description": "UK-based mobile software studio crafting fast, privacy-first, offline-capable Native Android applications.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
